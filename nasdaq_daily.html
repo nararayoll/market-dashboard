@@ -10,7 +10,7 @@
   .header { background: #1a6fe8; color: #fff; padding: 20px 16px 18px; }
   .header-title { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
   .header-price { font-size: 38px; font-weight: 700; letter-spacing: -1px; }
-  .header-change { font-size: 15px; margin-top: 4px; color: #4b7be4; background: #fff; display: inline-block; padding: 3px 10px; border-radius: 6px; font-weight: 700; }
+  .header-change { font-size: 15px; margin-top: 4px; color: #e44b4b; background: #fff; display: inline-block; padding: 3px 10px; border-radius: 6px; font-weight: 700; }
   .section { background: #fff; margin: 10px 12px; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
   .section-title { font-size: 13px; color: #888; padding: 12px 14px 4px; font-weight: 600; }
   table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -27,9 +27,9 @@
   .card-value { font-size: 15px; font-weight: 700; }
   .week52-wrap { padding: 14px 14px 16px; }
   .week52-bar-bg { background: #e8e8e8; border-radius: 4px; height: 8px; margin: 8px 0; position: relative; }
-  .week52-bar-fill { background: #1a6fe8; height: 8px; border-radius: 4px; width: 37.6%; }
+  .week52-bar-fill { background: #1a6fe8; height: 8px; border-radius: 4px; width: 41.2%; }
   .week52-labels { display: flex; justify-content: space-between; font-size: 11px; color: #888; }
-  .week52-current { position: absolute; top: -20px; left: 37.6%; transform: translateX(-50%); font-size: 11px; color: #1a6fe8; font-weight: 700; white-space: nowrap; }
+  .week52-current { position: absolute; top: -20px; left: 41.2%; transform: translateX(-50%); font-size: 11px; color: #1a6fe8; font-weight: 700; white-space: nowrap; }
   .reason-card { display: flex; align-items: flex-start; gap: 10px; padding: 11px 14px; border-bottom: 1px solid #f0f0f0; }
   .reason-card:last-child { border-bottom: none; }
   .reason-num { background: #1a6fe8; color: #fff; border-radius: 50%; width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
@@ -41,8 +41,8 @@
 
 <div class="header">
   <div class="header-title">나스닥 종합</div>
-  <div class="header-price">23,334.34</div>
-  <div class="header-change">▼ 729.04 (-3.03%)</div>
+  <div class="header-price">23,587.96</div>
+  <div class="header-change">▲ 253.62 (+1.09%)</div>
 </div>
 
 <div class="section">
@@ -57,6 +57,12 @@
       </tr>
     </thead>
     <tbody>
+        <tr>
+          <td>12.11</td>
+          <td><strong>23,587.96</strong></td>
+          <td style="color:#e44b4b">+253.62</td>
+          <td><span style="background:#e44b4b;color:#fff;padding:3px 10px;border-radius:5px;font-size:13px;font-weight:700">+1.09%</span></td>
+        </tr>
         <tr>
           <td>12.10</td>
           <td><strong>23,334.34</strong></td>
@@ -110,12 +116,6 @@
           <td><strong>24,479.21</strong></td>
           <td style="color:#e44b4b">+349.71</td>
           <td><span style="background:#e44b4b;color:#fff;padding:3px 10px;border-radius:5px;font-size:13px;font-weight:700">+1.45%</span></td>
-        </tr>
-        <tr>
-          <td>11.27</td>
-          <td><strong>24,129.50</strong></td>
-          <td style="color:#e44b4b">+543.70</td>
-          <td><span style="background:#e44b4b;color:#fff;padding:3px 10px;border-radius:5px;font-size:13px;font-weight:700">+2.31%</span></td>
         </tr></tbody>
   </table>
 </div>
@@ -123,16 +123,16 @@
 <div class="section">
   <div class="section-title">주요 지표</div>
   <div class="cards">
-    <div class="card"><div class="card-label">전일종가</div><div class="card-value">24,063.38</div></div>
-    <div class="card"><div class="card-label">시가</div><div class="card-value">23,872.02</div></div>
-    <div class="card"><div class="card-label">고가</div><div class="card-value" style="color:#e44b4b">24,194.92</div></div>
-    <div class="card"><div class="card-label">저가</div><div class="card-value" style="color:#4b7be4">23,303.29</div></div>
+    <div class="card"><div class="card-label">전일종가</div><div class="card-value">23,334.34</div></div>
+    <div class="card"><div class="card-label">시가</div><div class="card-value">23,358.51</div></div>
+    <div class="card"><div class="card-label">고가</div><div class="card-value" style="color:#e44b4b">23,717.38</div></div>
+    <div class="card"><div class="card-label">저가</div><div class="card-value" style="color:#4b7be4">23,278.07</div></div>
   </div>
   <div class="week52-wrap">
     <div class="card-label">52주 범위</div>
     <div class="week52-bar-bg">
       <div class="week52-bar-fill"></div>
-      <div class="week52-current">23,334</div>
+      <div class="week52-current">23,588</div>
     </div>
     <div class="week52-labels">
       <span>최저 20,690.25</span>
@@ -146,19 +146,19 @@
   
         <div class="reason-card">
           <span class="reason-num">1</span>
-          <span class="reason-text">Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go </span>
+          <span class="reason-text">Stock market today: Dow, S&P 500, Nasdaq post weekly losses after vola</span>
         </div>
         <div class="reason-card">
           <span class="reason-num">2</span>
-          <span class="reason-text">Trump blames Fed for steep stock market sell-off, calls Fed interest r</span>
+          <span class="reason-text">History Says President Donald Trump's Economy and the AI-Driven Stock </span>
         </div>
         <div class="reason-card">
           <span class="reason-num">3</span>
-          <span class="reason-text">Nvidia's 'fourfold' developments are driving the tech sell-off: Strate</span>
+          <span class="reason-text">Palantir CEO names two strongest AI stocks as Nvidia stock tumbles</span>
         </div>
 </div>
 
-<div class="updated">업데이트: 2026.12.11 20:14 KST</div>
+<div class="updated">업데이트: 2026.12.12 20:34 KST</div>
 
 </body>
 </html>
